@@ -2,7 +2,7 @@
 
 **Find files across your Windows PC, external drives and USB sticks.** Type part of a file name or folder path, then preview a PDF, image or text file right beside the results.
 
-**[Download Modunawa v1.7.3 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.7.3/Modunawa-1.7.3-Windows-x64.zip)** · [Release notes](https://github.com/wparkbr/modunawa/releases/latest)
+**[Download Modunawa v1.7.4 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.7.4/Modunawa-1.7.4-Windows-x64.zip)** · [Release notes](https://github.com/wparkbr/modunawa/releases/latest)
 
 ![Modunawa in dark mode showing 19 results for Harbor and a preview of the selected PDF report](assets/screenshots/search.png)
 
@@ -17,7 +17,7 @@ Modunawa는 PC와 외장하드, USB에 있는 파일을 한 번에 찾는 Window
 
 ![예제 파일에서 Harbor를 검색해 PDF 보고서를 미리 보는 한국어 화면](assets/screenshots/search-ko.png)
 
-위의 Modunawa ZIP 파일 하나만 내려받아 압축을 모두 푼 뒤 `BuscadorLocal.exe`를 실행하세요. **설정 → 언어**에서 한국어를 선택할 수 있습니다.
+위의 Modunawa ZIP 파일 하나만 내려받아 압축을 모두 푼 뒤 `Modunawa` 폴더에서 `Modunawa.exe`를 실행하세요. **설정 → 언어**에서 한국어를 선택할 수 있습니다.
 
 </details>
 
@@ -30,7 +30,7 @@ Esqueceu onde salvou um relatório? Digite o nome do projeto, escolha **Document
 
 ![Busca por Harbor em arquivos de exemplo com a prévia de um relatório em PDF](assets/screenshots/search-pt.png)
 
-Baixe apenas o ZIP do Modunawa no link acima, extraia todos os arquivos e execute `BuscadorLocal.exe`. Para mudar o idioma, acesse **Configurações → Idioma**.
+Baixe apenas o ZIP do Modunawa no link acima, extraia todos os arquivos e execute `Modunawa.exe` na pasta `Modunawa`. Para mudar o idioma, acesse **Configurações → Idioma**.
 
 </details>
 
@@ -43,20 +43,20 @@ Modunawa es una aplicación de Windows para buscar archivos en el equipo, en dis
 
 ![Búsqueda de Harbor en archivos de ejemplo con una vista previa del informe en PDF](assets/screenshots/search-es.png)
 
-Descarga solo el ZIP de Modunawa desde el enlace de arriba, extrae todos los archivos y ejecuta `BuscadorLocal.exe`. Puedes cambiar el idioma en **Configuración → Idioma**.
+Descarga solo el ZIP de Modunawa desde el enlace de arriba, extrae todos los archivos y ejecuta `Modunawa.exe` en la carpeta `Modunawa`. Puedes cambiar el idioma en **Configuración → Idioma**.
 
 </details>
 
 ## Find your first file
 
-1. **Extract the ZIP** and run `BuscadorLocal.exe`. Keep the extracted files together. No installer or administrator access is required.
+1. **Extract the ZIP**, open the `Modunawa` folder and run `Modunawa.exe`. Keep the extracted files together. No installer or administrator access is required.
 2. **Start typing.** Modunawa detects connected drives automatically. On the first run, results appear as it builds the file list.
 3. **Narrow the results** by drive, file type, date or size. For a report, choose **Documents → PDF**. Select a result and press **Space** to toggle the preview. Double-click to open it.
 4. **Press F1** for search examples and shortcuts. Choose **Settings → Language** to switch between English, Korean, Brazilian Portuguese and Spanish.
 
 To search inside documents, choose **Index contents** and then **Include text**. This optional feature stores extracted text locally without encryption.
 
-You only need the Modunawa ZIP. The identical BuscadorLocal ZIP and `BuscadorLocal.update` keep automatic updates working for existing installations.
+You only need the Modunawa ZIP. The BuscadorLocal ZIP and `BuscadorLocal.update` are for automatic updates. Existing installations keep their original file names so your shortcuts continue to work.
 
 ## License
 
