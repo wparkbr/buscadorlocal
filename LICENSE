@@ -1,0 +1,44 @@
+BuscadorLocal Freeware License
+Copyright © 2026 Atom Solutions. All rights reserved.
+
+1. Scope
+
+This license covers the proprietary BuscadorLocal application and its
+documentation distributed by Atom Solutions, including updates that carry
+these terms. It does not license the application's source code.
+
+2. Free use
+
+Atom Solutions grants individuals and organizations a non-exclusive,
+royalty-free license to install and use BuscadorLocal for personal purposes
+and for their own internal business or organizational activities, including
+commercial work. You may make backup copies and provide unmodified copies
+to your personnel for these purposes. Keep this license and all notices
+with the copies. You may share links to the official download page.
+
+3. Limits
+
+Unless Atom Solutions gives prior written permission, you may not sell,
+rent, sublicense, distribute externally, repackage or publish modified
+versions of the proprietary application. No rights in the Atom Solutions
+or BuscadorLocal names or logos are granted beyond identifying the product.
+
+4. Other rights and third-party software
+
+These terms do not restrict rights granted by applicable law, the GitHub
+Terms of Service for public repository content, or third-party licenses.
+Third-party components remain subject to their own licenses, which take
+precedence for those components. See the licenses folder in the Windows
+distribution. You may replace or relink LGPL-covered libraries with
+compatible modified versions, modify the application for your own use
+as required by those licenses, and reverse engineer it to debug those
+modifications.
+
+5. Warranty
+
+To the extent permitted by applicable law, the application is provided
+as is, without warranties of any kind. Mandatory legal rights remain
+unaffected.
+
+Official releases
+https://github.com/wparkbr/buscadorlocal/releases
