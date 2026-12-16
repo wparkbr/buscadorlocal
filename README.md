@@ -2,7 +2,7 @@
 
 Fast local file search for Windows.
 
-## [Download Modunawa v1.7.2 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.7.2/Modunawa-1.7.2-Windows-x64.zip)
+## [Download Modunawa v1.7.3 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.7.3/Modunawa-1.7.3-Windows-x64.zip)
 
 Extract the Modunawa ZIP and run `BuscadorLocal.exe`. You only need the Modunawa ZIP.
 
