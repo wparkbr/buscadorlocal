@@ -1,14 +1,62 @@
 <h1><img src="assets/Modunawa.png" width="48" height="48" align="middle" alt=""> Modunawa</h1>
 
-Fast local file search for Windows.
+**Find files across your Windows PC, external drives and USB sticks.** Type part of a file name or folder path, then preview a PDF, image or text file right beside the results.
 
-## [Download Modunawa v1.7.3 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.7.3/Modunawa-1.7.3-Windows-x64.zip)
+**[Download Modunawa v1.7.3 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.7.3/Modunawa-1.7.3-Windows-x64.zip)** · [Release notes](https://github.com/wparkbr/modunawa/releases/latest)
 
-Extract the Modunawa ZIP and run `BuscadorLocal.exe`. You only need the Modunawa ZIP.
+![Modunawa in dark mode showing 19 results for Harbor and a preview of the selected PDF report](assets/screenshots/search.png)
 
-The BuscadorLocal ZIP contains the same files. Existing installations use it and `BuscadorLocal.update` for automatic updates.
+*Modunawa v1.7.3 with sample files. Searching for `Harbor` finds 19 matches across several folders. The preview shows which report contains the chart.*
 
-[Release notes](https://github.com/wparkbr/modunawa/releases/latest)
+<details>
+<summary><strong>한국어</strong> · 프로그램 소개와 실행 화면</summary>
+
+Modunawa는 PC와 외장하드, USB에 있는 파일을 한 번에 찾는 Windows용 검색 프로그램입니다. 앱을 열면 연결된 드라이브에서 파일 목록을 자동으로 만들기 시작합니다. 폴더를 미리 지정할 필요가 없습니다.
+
+예를 들어 보고서의 위치가 기억나지 않으면 검색창에 프로젝트 이름을 입력하세요. 왼쪽에서 **문서 → PDF**를 선택해 결과를 좁히고, 파일을 한 번 클릭한 뒤 **미리보기**를 켜면 오른쪽에서 내용을 확인할 수 있습니다.
+
+![예제 파일에서 Harbor를 검색해 PDF 보고서를 미리 보는 한국어 화면](assets/screenshots/search-ko.png)
+
+위의 Modunawa ZIP 파일 하나만 내려받아 압축을 모두 푼 뒤 `BuscadorLocal.exe`를 실행하세요. **설정 → 언어**에서 한국어를 선택할 수 있습니다.
+
+</details>
+
+<details>
+<summary><strong>Português (Brasil)</strong> · Como funciona e tela do aplicativo</summary>
+
+O Modunawa é um aplicativo do Windows para localizar arquivos no computador, em HDs externos e em pen drives. Ao abrir o aplicativo, ele começa a indexar as unidades conectadas. Não é preciso escolher pastas antes de pesquisar.
+
+Esqueceu onde salvou um relatório? Digite o nome do projeto, escolha **Documentos → PDF** à esquerda e selecione um arquivo. Ative **Prévia** para conferir o conteúdo à direita.
+
+![Busca por Harbor em arquivos de exemplo com a prévia de um relatório em PDF](assets/screenshots/search-pt.png)
+
+Baixe apenas o ZIP do Modunawa no link acima, extraia todos os arquivos e execute `BuscadorLocal.exe`. Para mudar o idioma, acesse **Configurações → Idioma**.
+
+</details>
+
+<details>
+<summary><strong>Español</strong> · Cómo funciona y captura de pantalla</summary>
+
+Modunawa es una aplicación de Windows para buscar archivos en el equipo, en discos externos y en memorias USB. Al abrirla, empieza a indexar las unidades conectadas sin que tengas que elegir carpetas.
+
+¿No recuerdas dónde guardaste un informe? Escribe el nombre del proyecto, elige **Documentos → PDF** a la izquierda y selecciona un archivo. Activa **Vista previa** para ver su contenido a la derecha.
+
+![Búsqueda de Harbor en archivos de ejemplo con una vista previa del informe en PDF](assets/screenshots/search-es.png)
+
+Descarga solo el ZIP de Modunawa desde el enlace de arriba, extrae todos los archivos y ejecuta `BuscadorLocal.exe`. Puedes cambiar el idioma en **Configuración → Idioma**.
+
+</details>
+
+## Find your first file
+
+1. **Extract the ZIP** and run `BuscadorLocal.exe`. Keep the extracted files together. No installer or administrator access is required.
+2. **Start typing.** Modunawa detects connected drives automatically. On the first run, results appear as it builds the file list.
+3. **Narrow the results** by drive, file type, date or size. For a report, choose **Documents → PDF**. Select a result and press **Space** to toggle the preview. Double-click to open it.
+4. **Press F1** for search examples and shortcuts. Choose **Settings → Language** to switch between English, Korean, Brazilian Portuguese and Spanish.
+
+To search inside documents, choose **Index contents** and then **Include text**. This optional feature stores extracted text locally without encryption.
+
+You only need the Modunawa ZIP. The identical BuscadorLocal ZIP and `BuscadorLocal.update` keep automatic updates working for existing installations.
 
 ## License
 
