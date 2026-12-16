@@ -1,12 +1,18 @@
-# MODUNAWA
+# Modunawa
 
-Fast local file search for Windows. Formerly BuscadorLocal. The download and executable retain their original filenames so existing installations can update automatically.
+Fast local file search for Windows.
 
-[Download MODUNAWA for Windows x64](https://github.com/wparkbr/modunawa/releases/latest)
+## [Download Modunawa v1.7.2 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.7.2/Modunawa-1.7.2-Windows-x64.zip)
+
+Extract the Modunawa ZIP and run `BuscadorLocal.exe`. You only need the Modunawa ZIP.
+
+The BuscadorLocal ZIP contains the same files. Existing installations use it and `BuscadorLocal.update` for automatic updates.
+
+[Release notes](https://github.com/wparkbr/modunawa/releases/latest)
 
 ## License
 
-MODUNAWA is proprietary freeware from Atom Solutions. Personal use and internal business use are free. You may install it for your team and keep backups. Please share the official download link. Resale and external redistribution require written permission.
+Modunawa is proprietary freeware from Atom Solutions. Personal use and internal business use are free. You may install it for your team and keep backups. Please share the official download link. Resale and external redistribution require written permission.
 
 - **한국어** 개인과 기업 내부 업무에 무료로 사용할 수 있습니다. 재판매 및 외부 재배포에는 사전 서면 허가가 필요합니다.
 - **Português** O uso pessoal e o uso interno nas empresas são gratuitos. A revenda e a redistribuição externa exigem autorização prévia por escrito.
