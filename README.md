@@ -1,4 +1,4 @@
-# 모두나와 (MODUNAWA)
+# MODUNAWA
 
 Fast local file search for Windows. Formerly BuscadorLocal. The download and executable retain their original filenames so existing installations can update automatically.
 
