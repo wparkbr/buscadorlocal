@@ -2,7 +2,7 @@
 
 Fast local file search for Windows. Formerly BuscadorLocal. The download and executable retain their original filenames so existing installations can update automatically.
 
-[Download MODUNAWA for Windows x64](https://github.com/wparkbr/buscadorlocal/releases/latest)
+[Download MODUNAWA for Windows x64](https://github.com/wparkbr/modunawa/releases/latest)
 
 ## License
 
