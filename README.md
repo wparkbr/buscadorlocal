@@ -1,4 +1,4 @@
-# Modunawa
+<h1><img src="assets/Modunawa.png" width="48" height="48" align="middle" alt=""> Modunawa</h1>
 
 Fast local file search for Windows.
 
