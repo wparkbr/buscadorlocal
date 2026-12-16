@@ -2,7 +2,7 @@
 
 **Find files across your Windows PC, external drives and USB sticks.** Type part of a file name or folder path, then preview a PDF, image or text file right beside the results.
 
-**[Download Modunawa v1.8.0 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.8.0/Modunawa-1.8.0-Windows-x64.zip)** · [Release notes](https://github.com/wparkbr/modunawa/releases/latest)
+**[Download Modunawa v1.8.1 for Windows x64](https://github.com/wparkbr/modunawa/releases/download/v1.8.1/Modunawa-1.8.1-Windows-x64.zip)** · [Release notes](https://github.com/wparkbr/modunawa/releases/latest)
 
 ![Modunawa in dark mode showing 19 results for Harbor and a preview of the selected PDF report](assets/screenshots/search.png)
 
@@ -15,7 +15,7 @@ Modunawa는 PC와 외장하드, USB에 있는 파일을 한 번에 찾는 Window
 
 예를 들어 보고서의 위치가 기억나지 않으면 검색창에 프로젝트 이름을 입력하세요. 왼쪽에서 **문서 → PDF**를 선택해 결과를 좁히고, 파일을 한 번 클릭한 뒤 **미리보기**를 켜면 오른쪽에서 내용을 확인할 수 있습니다.
 
-검색 결과에서 **Ctrl+클릭**으로 여러 파일을 고르거나 **Shift+클릭**으로 범위를 선택하세요. **Delete**를 누른 뒤 전체 경로를 확인하면 원본 파일을 Windows 휴지통으로 옮길 수 있습니다. 폴더는 제외됩니다.
+검색 결과에서 **Ctrl+클릭**으로 여러 파일을 고르거나 **Shift+클릭**으로 범위를 선택하세요. **Delete**를 누른 뒤 전체 경로를 확인하면 원본 파일을 Windows 휴지통으로 옮길 수 있습니다. 폴더는 제외됩니다. 파일이 계속 사용 중이라면 표시된 경로를 확인하고 해당 파일을 연 프로그램을 닫은 뒤 다시 시도하세요.
 
 ![예제 파일에서 Harbor를 검색해 PDF 보고서를 미리 보는 한국어 화면](assets/screenshots/search-ko.png)
 
@@ -30,7 +30,7 @@ O Modunawa é um aplicativo do Windows para localizar arquivos no computador, em
 
 Esqueceu onde salvou um relatório? Digite o nome do projeto, escolha **Documentos → PDF** à esquerda e selecione um arquivo. Ative **Prévia** para conferir o conteúdo à direita.
 
-Use **Ctrl+clique** para escolher vários arquivos ou **Shift+clique** para um intervalo. Pressione **Delete** e confira os caminhos antes de mover os arquivos originais para a Lixeira do Windows. As pastas são ignoradas.
+Use **Ctrl+clique** para escolher vários arquivos ou **Shift+clique** para um intervalo. Pressione **Delete** e confira os caminhos antes de mover os arquivos originais para a Lixeira do Windows. As pastas são ignoradas. Se um arquivo continuar em uso, confira o caminho indicado, feche o programa que o utiliza e tente novamente.
 
 ![Busca por Harbor em arquivos de exemplo com a prévia de um relatório em PDF](assets/screenshots/search-pt.png)
 
@@ -45,7 +45,7 @@ Modunawa es una aplicación de Windows para buscar archivos en el equipo, en dis
 
 ¿No recuerdas dónde guardaste un informe? Escribe el nombre del proyecto, elige **Documentos → PDF** a la izquierda y selecciona un archivo. Activa **Vista previa** para ver su contenido a la derecha.
 
-Usa **Ctrl+clic** para elegir varios archivos o **Mayús+clic** para un intervalo. Pulsa **Supr** y revisa las rutas antes de mover los archivos originales a la papelera de Windows. Se omiten las carpetas.
+Usa **Ctrl+clic** para elegir varios archivos o **Mayús+clic** para un intervalo. Pulsa **Supr** y revisa las rutas antes de mover los archivos originales a la papelera de Windows. Se omiten las carpetas. Si un archivo sigue en uso, revisa la ruta indicada, cierra el programa que lo utiliza y vuelve a intentarlo.
 
 ![Búsqueda de Harbor en archivos de ejemplo con una vista previa del informe en PDF](assets/screenshots/search-es.png)
 
@@ -60,7 +60,7 @@ Descarga solo el ZIP de Modunawa desde el enlace de arriba, extrae todos los arc
 3. **Narrow the results** by drive, file type, date or size. For a report, choose **Documents → PDF**. Select a result and press **Space** to toggle the preview. Double-click to open it.
 4. **Press F1** for search examples and shortcuts. Choose **Settings → Language** to switch between English, Korean, Brazilian Portuguese and Spanish.
 
-To move files to the Windows Recycle Bin, **Ctrl+click** individual results, **Shift+click** a range or press **Ctrl+A** for all results. Press **Delete** and review the original paths before confirming. Folders are skipped.
+To move files to the Windows Recycle Bin, **Ctrl+click** individual results, **Shift+click** a range or press **Ctrl+A** for all results. Press **Delete** and review the original paths before confirming. Folders are skipped. If a file is still in use, check the path shown, close the program using it and try again.
 
 To search inside documents, choose **Index contents** and then **Include text**. This optional feature stores extracted text locally without encryption.
 
